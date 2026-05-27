@@ -1,6 +1,6 @@
 # Straya Building Static Website
 
-This is a simple static HTML website for Straya Building. It has no WordPress, PHP, database, build tool, or external image hotlinks.
+This is a simple static HTML website for Straya Building / Straya Renovation. It has no WordPress, PHP, database, backend, build tool, or external image hotlinks.
 
 Pages:
 
@@ -44,6 +44,9 @@ Provided by the project brief:
       logo/
         straya-building-logo.jpeg
       stock/
+        residential-renovation.jpg
+        commercial-builder.jpg
+        construction-detail.jpg
       local/
 ```
 
@@ -72,25 +75,28 @@ git push -u origin main
 
 1. Open Hostinger File Manager or connect by FTP/SFTP.
 2. Go to the domain's `public_html` folder.
-3. Upload these website files and folders into `public_html`.
+3. Upload `index.html`, `about.html`, `contact.html`, `README.md`, and the full `assets` folder into `public_html`.
 4. Make sure `index.html` is directly inside `public_html`, not inside another nested folder.
-5. Visit the domain and check the Home, About Us, and Contact Us links.
+5. Visit the domain and check the Home, About Us, Contact Us, phone, email, and Google Maps links.
 
 ## Photo Credits
 
-No external stock photos were downloaded or used.
+No external images are hotlinked. All website images are saved locally under `assets/images/`.
+
+- `assets/images/logo/straya-building-logo.jpeg` - supplied in the project `logo/` folder.
+- `assets/images/stock/residential-renovation.jpg` - Pexels photo by Brett Jordan: https://www.pexels.com/photo/residential-home-construction-and-renovation-28885519/
+- `assets/images/stock/commercial-builder.jpg` - Pexels photo by CK Seng: https://www.pexels.com/photo/urban-construction-site-with-high-rise-building-32710597/
+- `assets/images/stock/construction-detail.jpg` - Pexels photo by This Viktọ: https://www.pexels.com/photo/men-working-on-a-construction-site-while-wearing-hard-hats-10202856/
 
 The files in `Photoes/` were reviewed as design references only. They appear to be phone screenshots of search/image results with visible interface overlays and third-party sources, so they were not used as website content.
 
-The logo from `logo/logo.jpeg` was copied to `assets/images/logo/straya-building-logo.jpeg` and used throughout the site.
-
 ## Contact Form Note
 
-The contact form is static and uses `mailto:info@strayabuilding.com.au`. This opens the visitor's email application. For direct website submissions, add a backend endpoint or a form service such as Formspree, Netlify Forms, Basin, or a Hostinger-supported form handler.
+The contact form is static and uses `mailto:info@strayabuilding.com.au`. This opens the visitor's email application. For direct website submissions, connect a backend endpoint or form service later, such as Formspree, Netlify Forms, Basin, or a Hostinger-supported form handler.
 
 ## Missing Information Or Assumptions
 
 - Builder licence details were not visible in the supplied files and were not invented.
-- Insurance, project portfolio, staff profiles, testimonials, and service-area claims were not supplied and were not invented.
+- Insurance, project portfolio, staff profiles, testimonials, awards, and years-in-business claims were not supplied and were not invented.
 - The address was supplied in the brief; the ABN image only showed main business location as `VIC 3106`.
-- The website uses the logo's black and gold visual style as the main theme.
+- The visual design uses the logo's black and gold identity with white, charcoal, and warm neutral supporting colours.
