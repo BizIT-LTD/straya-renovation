@@ -4,18 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact Us | Straya Building</title>
-  <meta name="description" content="Contact Straya Building for commercial and residential building enquiries. Call 0410 451 119 or email info@strayabuilding.com.au.">
+  <meta name="description" content="Contact Straya Building for commercial and residential building enquiries. Call 0410 451 119 or email info@strayabuilding.com.au. Based in Macleod, Victoria.">
   <meta property="og:title" content="Contact Straya Building">
-  <meta property="og:description" content="Call, email, or visit Straya Building in Macleod, Victoria.">
+  <meta property="og:description" content="Call, email, or visit Straya Building in Macleod, Victoria for commercial and residential building enquiries.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/images/stock/commercial-builder.jpg">
+  <meta property="og:image" content="assets/images/stock/commercial-construction.jpg">
   <link rel="icon" href="assets/images/logo/straya-building-logo.jpeg">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+
   <header class="site-header">
-    <a class="brand" href="index.html" aria-label="Straya Building home">
-      <img src="assets/images/logo/straya-building-logo.jpeg" width="1279" height="791" alt="Straya Building logo">
+    <a class="brand" href="index.html" aria-label="Straya Building — go to home page">
+      <img src="assets/images/logo/straya-building-logo.jpeg"
+           width="1279" height="791"
+           alt="Straya Building logo">
     </a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
       <span></span>
@@ -31,71 +34,143 @@
   </header>
 
   <main>
-    <section class="page-hero compact">
-      <img src="assets/images/stock/commercial-builder.jpg" width="1600" height="1200" alt="Commercial building site exterior">
-      <div>
+
+    <!-- ── Page hero ─────────────────────────────────────────── -->
+    <section class="page-hero">
+      <div class="page-hero-bg">
+        <img src="assets/images/stock/commercial-construction.jpg"
+             width="1600" height="1067"
+             alt="Modern commercial glass building exterior showing clean architectural lines">
+      </div>
+      <div class="page-hero-content">
         <p class="eyebrow">Contact Us</p>
         <h1>Talk to Straya Building about your project.</h1>
-        <p>For commercial, residential, renovation, and extension enquiries, contact the team by phone or email.</p>
+        <p>For commercial, residential, renovation, and extension enquiries — contact the team directly by phone or email.</p>
       </div>
     </section>
 
-    <section class="section contact-layout">
-      <div class="contact-panel">
-        <p class="eyebrow">Contact Details</p>
-        <h2>Get in touch directly.</h2>
-        <ul class="contact-list">
-          <li>
-            <span>Email</span>
-            <a href="mailto:info@strayabuilding.com.au">info@strayabuilding.com.au</a>
-          </li>
-          <li>
-            <span>Phone</span>
-            <a href="tel:+61410451119">0410 451 119</a>
-          </li>
-          <li>
-            <span>Address</span>
-            <a href="https://www.google.com/maps/search/?api=1&query=129%20Greensborough%20Rd%2C%20Macleod%20VIC%203085" target="_blank" rel="noopener">129 Greensborough Rd, Macleod VIC 3085</a>
-          </li>
-        </ul>
-        <div class="button-row">
-          <a class="button button-primary" href="tel:+61410451119">Call Now</a>
-          <a class="button button-secondary-dark" href="mailto:info@strayabuilding.com.au">Email Us</a>
+    <!-- ── Contact section ───────────────────────────────────── -->
+    <section class="section">
+      <div class="contact-grid">
+
+        <!-- Contact info -->
+        <div class="contact-card">
+          <p class="eyebrow">Get In Touch</p>
+          <h2>Contact Details</h2>
+          <p>Call or email directly — we respond to all commercial and residential building enquiries.</p>
+
+          <div class="contact-detail">
+            <div class="contact-icon" aria-hidden="true">&#9742;</div>
+            <div>
+              <div class="contact-detail-label">Phone</div>
+              <a href="tel:+61410451119">0410 451 119</a>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-icon" aria-hidden="true">&#9993;</div>
+            <div>
+              <div class="contact-detail-label">Email</div>
+              <a href="mailto:info@strayabuilding.com.au">info@strayabuilding.com.au</a>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-icon" aria-hidden="true">&#9679;</div>
+            <div>
+              <div class="contact-detail-label">Address</div>
+              <a href="https://www.google.com/maps/search/?api=1&query=129+Greensborough+Rd+Macleod+VIC+3085"
+                 target="_blank" rel="noopener">
+                129 Greensborough Rd, Macleod VIC 3085
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-actions">
+            <a class="btn btn-gold" href="tel:+61410451119">Call Now</a>
+            <a class="btn btn-outline-dark" href="mailto:info@strayabuilding.com.au">Email Us</a>
+          </div>
         </div>
+
+        <!-- Enquiry form -->
+        <div class="contact-form-card">
+          <p class="eyebrow">Enquiry Form</p>
+          <h2>Send Project Details</h2>
+          <p>Describe your project and we'll be in touch. All fields marked with * are required.</p>
+
+          <form action="mailto:info@strayabuilding.com.au" method="post" enctype="text/plain" novalidate>
+
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input id="name" name="name" type="text"
+                     autocomplete="name" required
+                     placeholder="Your full name">
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input id="email" name="email" type="email"
+                     autocomplete="email" required
+                     placeholder="your@email.com">
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input id="phone" name="phone" type="tel"
+                     autocomplete="tel"
+                     placeholder="0400 000 000">
+            </div>
+
+            <div class="form-group">
+              <label for="message">Project Details *</label>
+              <textarea id="message" name="message" rows="6" required
+                        placeholder="Describe your project — type of work, location, timing, and any other relevant details."></textarea>
+            </div>
+
+            <button class="btn btn-gold" type="submit">Send Enquiry</button>
+
+            <p class="form-note">This form opens your default email application. For direct website form submissions, a backend form service (such as Formspree or Netlify Forms) would need to be connected.</p>
+
+          </form>
+        </div>
+
       </div>
-
-      <form class="contact-form" action="mailto:info@strayabuilding.com.au" method="post" enctype="text/plain">
-        <p class="eyebrow">Enquiry Form</p>
-        <h2>Send project details</h2>
-        <label for="name">Name</label>
-        <input id="name" name="name" type="text" autocomplete="name" required>
-
-        <label for="email">Email</label>
-        <input id="email" name="email" type="email" autocomplete="email" required>
-
-        <label for="phone">Phone</label>
-        <input id="phone" name="phone" type="tel" autocomplete="tel">
-
-        <label for="message">Project details</label>
-        <textarea id="message" name="message" rows="6" required></textarea>
-
-        <button class="button button-primary" type="submit">Email Enquiry</button>
-        <p class="form-note">This static form opens your email app. A backend or form service is required for direct website submissions.</p>
-      </form>
     </section>
+
   </main>
 
   <footer class="site-footer">
-    <div>
-      <strong>Straya Building</strong>
-      <p>Commercial & Residential Builder</p>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/images/logo/straya-building-logo.jpeg"
+             width="1279" height="791"
+             alt="Straya Building logo">
+        <p>Commercial and residential building services for Victoria. Practical coordination, clear communication, and quality building outcomes.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <address>
+          <a href="tel:+61410451119">0410 451 119</a>
+          <a href="mailto:info@strayabuilding.com.au">info@strayabuilding.com.au</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=129+Greensborough+Rd+Macleod+VIC+3085"
+             target="_blank" rel="noopener">
+            129 Greensborough Rd<br>Macleod VIC 3085
+          </a>
+        </address>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <nav aria-label="Footer navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact Us</a>
+        </nav>
+      </div>
     </div>
-    <address>
-      <a href="mailto:info@strayabuilding.com.au">info@strayabuilding.com.au</a><br>
-      <a href="tel:+61410451119">0410 451 119</a><br>
-      129 Greensborough Rd, Macleod VIC 3085
-    </address>
-    <p>&copy; 2026 Straya Building and Construction Pty Ltd. All rights reserved.</p>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Straya Building and Construction Pty Ltd. All rights reserved.</span>
+      <span>ABN 40 690 564 231</span>
+    </div>
   </footer>
 
   <script src="assets/js/main.js"></script>

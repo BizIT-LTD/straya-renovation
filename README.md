@@ -1,102 +1,111 @@
-# Straya Building Static Website
+# Straya Building — Static Website
 
-This is a simple static HTML website for Straya Building / Straya Renovation. It has no WordPress, PHP, database, backend, build tool, or external image hotlinks.
+Commercial and residential builder website for **Straya Building and Construction Pty Ltd**.
 
-Pages:
+Static HTML — no build system, no PHP, no WordPress. Upload folder contents directly to Hostinger `public_html`.
 
-- `index.html` - Home
-- `about.html` - About Us
-- `contact.html` - Contact Us
+---
 
-## Company Details Used
+## File Structure
 
-Visible in `ABN/abn.jpeg`:
-
-- Entity name: STRAYA BUILDING AND CONSTRUCTION PTY LTD
-- ABN: 40 690 564 231
-- ACN: 690 564 231
-- Entity type: Australian Private Company
-- ABN status: Active from September 1, 2025
-- GST: Registered from September 1, 2025
-- Main business location: VIC 3106
-
-Provided by the project brief:
-
-- Email: info@strayabuilding.com.au
-- Phone: 0410 451 119
-- Address: 129 Greensborough Rd, Macleod VIC 3085
-- Business type: Commercial and residential builder
-
-## Folder Structure
-
-```text
+```
 /
-  index.html
-  about.html
-  contact.html
-  README.md
-  assets/
-    css/
-      style.css
-    js/
-      main.js
-    images/
-      logo/
-        straya-building-logo.jpeg
-      stock/
-        residential-renovation.jpg
-        commercial-builder.jpg
-        construction-detail.jpg
-      local/
+├── index.html
+├── about.html
+├── contact.html
+├── assets/
+│   ├── css/style.css          Single stylesheet, no frameworks
+│   ├── js/main.js             Mobile nav toggle only
+│   └── images/
+│       ├── logo/
+│       │   └── straya-building-logo.jpeg
+│       └── stock/             All photography stored locally — no hotlinks
+│           ├── hero-modern-builder.jpg
+│           ├── residential-renovation.jpg
+│           ├── commercial-construction.jpg
+│           ├── building-detail.jpg
+│           └── team-on-site.jpg
+├── ABN/
+│   └── abn.jpeg               Official ABN register screenshot (source of truth)
+└── Photoes/                   Original supplied photos — not used in the live site
 ```
 
-## Local Use
-
-Open `index.html` directly in a browser. The site uses relative links, so it works from the file system, GitHub, or Hostinger `public_html`.
-
-## Upload To GitHub
-
-1. Create a new GitHub repository.
-2. Upload `index.html`, `about.html`, `contact.html`, `README.md`, and the full `assets` folder.
-3. Commit the files to the main branch.
-
-Optional command line flow:
-
-```bash
-git init
-git add .
-git commit -m "Add static Straya Building website"
-git branch -M main
-git remote add origin YOUR_GITHUB_REPOSITORY_URL
-git push -u origin main
-```
-
-## Deploy To Hostinger
-
-1. Open Hostinger File Manager or connect by FTP/SFTP.
-2. Go to the domain's `public_html` folder.
-3. Upload `index.html`, `about.html`, `contact.html`, `README.md`, and the full `assets` folder into `public_html`.
-4. Make sure `index.html` is directly inside `public_html`, not inside another nested folder.
-5. Visit the domain and check the Home, About Us, Contact Us, phone, email, and Google Maps links.
+---
 
 ## Photo Credits
 
-No external images are hotlinked. All website images are saved locally under `assets/images/`.
+All stock photography is free for commercial use. No attribution required under their respective licences, but credited here for reference.
 
-- `assets/images/logo/straya-building-logo.jpeg` - supplied in the project `logo/` folder.
-- `assets/images/stock/residential-renovation.jpg` - Pexels photo by Brett Jordan: https://www.pexels.com/photo/residential-home-construction-and-renovation-28885519/
-- `assets/images/stock/commercial-builder.jpg` - Pexels photo by CK Seng: https://www.pexels.com/photo/urban-construction-site-with-high-rise-building-32710597/
-- `assets/images/stock/construction-detail.jpg` - Pexels photo by This Viktọ: https://www.pexels.com/photo/men-working-on-a-construction-site-while-wearing-hard-hats-10202856/
+| File | Source | Licence |
+|------|--------|---------|
+| `hero-modern-builder.jpg` | Pexels · Photo ID 7031581 | [Pexels Licence](https://www.pexels.com/license/) |
+| `residential-renovation.jpg` | Unsplash · photo-1600585154340-be6161a56a0c | [Unsplash Licence](https://unsplash.com/license) |
+| `commercial-construction.jpg` | Pexels · Photo ID 11861957 | [Pexels Licence](https://www.pexels.com/license/) |
+| `building-detail.jpg` | Pexels · Photo ID 210695 | [Pexels Licence](https://www.pexels.com/license/) |
+| `team-on-site.jpg` | Pexels · Photo ID 1078879 | [Pexels Licence](https://www.pexels.com/license/) |
 
-The files in `Photoes/` were reviewed as design references only. They appear to be phone screenshots of search/image results with visible interface overlays and third-party sources, so they were not used as website content.
+The files in `Photoes/` are phone screenshots of image search results with third-party UI overlays. They were reviewed as references only and are not used in the live site.
+
+---
 
 ## Contact Form Note
 
-The contact form is static and uses `mailto:info@strayabuilding.com.au`. This opens the visitor's email application. For direct website submissions, connect a backend endpoint or form service later, such as Formspree, Netlify Forms, Basin, or a Hostinger-supported form handler.
+The enquiry form on `contact.html` uses `action="mailto:..."` which opens the visitor's email application. This is front-end only — no server-side processing occurs.
 
-## Missing Information Or Assumptions
+**To enable direct website submissions**, connect a form service:
+- [Formspree](https://formspree.io) — update `action` to your Formspree endpoint and remove `enctype`
+- [Netlify Forms](https://www.netlify.com/products/forms/) — add `data-netlify="true"` attribute to `<form>`
+- Custom PHP `mail()` handler if Hostinger PHP is enabled
 
-- Builder licence details were not visible in the supplied files and were not invented.
-- Insurance, project portfolio, staff profiles, testimonials, awards, and years-in-business claims were not supplied and were not invented.
-- The address was supplied in the brief; the ABN image only showed main business location as `VIC 3106`.
-- The visual design uses the logo's black and gold identity with white, charcoal, and warm neutral supporting colours.
+---
+
+## Deployment — Hostinger
+
+1. Upload all files to `public_html/` maintaining the folder structure exactly.
+2. Confirm `index.html` is in the root of `public_html/` (not inside a subfolder).
+3. All image and CSS paths are relative — no URL changes required.
+4. No `.htaccess` rules needed for basic static hosting.
+5. Check: Home, About, Contact pages load; logo loads; mobile menu works; phone/email links are clickable.
+
+---
+
+## Local Use
+
+Open `index.html` directly in a browser. Relative paths work from the file system — no server needed.
+
+---
+
+## Company Details (from ABN register — `ABN/abn.jpeg`)
+
+| Field | Value |
+|-------|-------|
+| Entity Name | STRAYA BUILDING AND CONSTRUCTION PTY LTD |
+| ABN | 40 690 564 231 |
+| ACN | 690 564 231 |
+| Entity Type | Australian Private Company |
+| ABN Status | Active from 1 September 2025 |
+| GST | Registered from 1 September 2025 |
+| Main Business Location | VIC 3106 |
+
+Contact details (from project brief):
+- **Email:** info@strayabuilding.com.au
+- **Phone:** 0410 451 119
+- **Address:** 129 Greensborough Rd, Macleod VIC 3085
+
+---
+
+## Design Notes
+
+- **Colour palette:** charcoal-black `#0b0b09` · warm gold `#c8a84a` · cream `#f6f3ec` · white `#ffffff`
+- **Typography:** system UI font stack — works offline, no Google Fonts dependency
+- **Responsive breakpoints:** 1024px · 768px · 480px
+- **No external CSS or JS frameworks** — pure CSS Grid / Flexbox and minimal vanilla JS
+- **Logo sizing:** max-height 62 px desktop · 50 px mobile (CSS-controlled, not HTML attributes)
+
+---
+
+## Assumptions and Omissions
+
+- Builder licence details were not visible in supplied files and were not invented.
+- Insurance, project portfolio, staff profiles, testimonials, awards, and years-in-business claims were not supplied and are not included.
+- The street address (129 Greensborough Rd, Macleod VIC 3085) was supplied in the project brief; the ABN register shows main business location as VIC 3106.
