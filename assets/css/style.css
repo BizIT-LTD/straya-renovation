@@ -72,8 +72,8 @@ a { color: inherit; }
 
 .brand img {
   width: auto;
-  max-height: 62px;
-  max-width: min(240px, 52vw);
+  max-height: 68px;
+  max-width: min(280px, 55vw);
   object-fit: contain;
 }
 
@@ -565,7 +565,7 @@ h3 {
 }
 
 .footer-brand img {
-  max-height: 48px;
+  max-height: 44px;
   width: auto;
   margin-bottom: 1rem;
   opacity: 0.9;
@@ -950,8 +950,8 @@ dd { font-weight: 700; margin: 0; }
   .site-header { height: 68px; }
 
   .brand img {
-    max-height: 50px;
-    max-width: min(210px, 58vw);
+    max-height: 54px;
+    max-width: min(230px, 62vw);
   }
 
   .menu-toggle { display: flex; }
